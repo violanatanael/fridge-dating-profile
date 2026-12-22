@@ -1,7 +1,7 @@
 """Your fridge writes your dating profile: one line to /output/entry.txt."""
 import os
 
-LINE = "Emotionally available, keeps three mustards and one mystery container, seeks someone who finishes leftovers instead of starting new ones."
+LINE = "My human is emotionally available and mostly house-trained; I keep his three mustards, one mystery container from March, and the secrets he reheats at 2 a.m."
 
 def main() -> None:
     out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
